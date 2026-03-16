@@ -27,6 +27,10 @@ public class BankAccount {
         return balance;
     }
 
+    public boolean isLowBalance(double threshold) {
+    return balance < threshold;
+    }
+
     public String getOwner() {
         return owner;
     }
